@@ -7,7 +7,7 @@
 - `reviewed`: the final dataset: the second pass checked row by row (statements corrected,
   split, added or removed), same columns. `second_pass_annotation` stays as the raw LLM output.
   The review was done by hand with model assistance, so no script writes this table; its
-  content is exported in data/reviewed.xlsx.
+  content is exported to data/suspilne_annotations.xlsx (export_xlsx.py).
 
 The database file comes from DATABASE_URL; the default is data/telegram.db in this repository.
 The code never recreates or empties it: create_all() only adds tables that are missing, every
