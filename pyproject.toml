@@ -1,0 +1,17 @@
+[project]
+name = "telegram-regulation-pipeline"
+version = "0.1.0"
+description = "Data pipeline for a study essay on regulating or banning Telegram in Ukraine (Suspilne articles, LLM coding)."
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "openai>=1.0",
+    "openpyxl>=3.1",
+    "pydantic>=2.0",
+    "requests>=2.31",
+    "sqlalchemy>=2.0",
+]
+
+[tool.uv]
+package = false

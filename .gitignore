@@ -1,0 +1,10 @@
+.env
+.venv/
+__pycache__/
+.cache/
+data/*
+!data/reviewed.xlsx
+*.db
+*.db-wal
+*.db-shm
+.DS_Store
